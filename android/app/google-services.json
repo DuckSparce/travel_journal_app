@@ -41,6 +41,43 @@
           ]
         }
       }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531441815653:android:990e4758c4bd6726f2768c",
+        "android_client_info": {
+          "package_name": "com.example.travel_journal.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531441815653-lr95j5if7p1kftr2irfvuhlqaobimhfq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travel_journal.dev",
+            "certificate_hash": "a990a32e9341ce1b4a62fa380463e44ebda55e0c"
+          }
+        },
+        {
+          "client_id": "531441815653-t1devr4ndv5v7g8tltnae27ohhg9n0q5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChxRPZ2CXhdQKTMD4LszJ6Pollg8Bv9VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531441815653-t1devr4ndv5v7g8tltnae27ohhg9n0q5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
     }
   ],
   "configuration_version": "1"
